@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Système de Gestion des Rendez-vous Médicaux
 
-## Getting Started
+Une application web moderne pour la gestion des rendez-vous médicaux, développée avec Next.js et Tailwind CSS.
 
-First, run the development server:
+## 🏥 Fonctionnalités
 
+- **Authentification Multi-utilisateurs**
+  - Connexion pour médecins
+  - Connexion pour patients
+  - Connexion pour infirmières
+
+- **Gestion des Rendez-vous**
+  - Prise de rendez-vous
+  - Modification des rendez-vous
+  - Annulation des rendez-vous
+  - Consultation de l'historique
+
+- **Tableaux de Bord Personnalisés**
+  - Dashboard médecin
+  - Dashboard patient
+  - Dashboard infirmière
+
+## 🚀 Technologies Utilisées
+
+- **Frontend**
+  - Next.js 13+
+  - Tailwind CSS
+  - TypeScript
+  - React
+
+## 💻 Installation
+
+1. Clonez le repository
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/mohamedmahrouch/medical-appointments-frontend.git
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Installez les dépendances
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Lancez le serveur de développement
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Ouvrez [http://localhost:3000](http://localhost:3000) dans votre navigateur
 
-## Learn More
+## 🛠️ Structure du Projet
 
-To learn more about Next.js, take a look at the following resources:
+```
+app/
+├── auth/           # Pages d'authentification
+├── medecins/       # Interface médecin
+├── patients/       # Interface patient
+├── infiermiers/    # Interface infirmière
+└── Rendez-vous/    # Gestion des rendez-vous
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+components/         # Composants réutilisables
+styles/            # Styles globaux
+types/             # Types TypeScript
+utils/             # Utilitaires et helpers
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 👥 Contribution
 
-## Deploy on Vercel
+Les contributions sont les bienvenues ! N'hésitez pas à ouvrir une issue ou soumettre une pull request.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
